@@ -79,7 +79,7 @@ a hash, not as readable text.
 
 | Role | Username | Email |
 |---|---|---|
-| Admin | Irene Admin | `irenewacu12@gmail.com` |
+ The administrator password is provided during the local setup process. For security reasons, it must be changed before using the system.
 
 Change the password before using the account outside a local demonstration.
 Running the seed script again promotes the Irene account to admin but does
@@ -150,5 +150,4 @@ Local checks run with the XAMPP services active:
 - `?page=api_search&q=fit` returned HTTP 200 with a JSON search result from the
   local database.
 
-No automated test suite is included in the repository; the checks above are
-local syntax and HTTP smoke tests.
+
