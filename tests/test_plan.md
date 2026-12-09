@@ -5,10 +5,6 @@
 This test plan is used to check whether the Online Women's Fitness Program System works correctly and meets its requirements.
 
 ## 2. Test Cases
- All 12 test cases were executed successfully. The system was tested to verify registration, login, program management, enrolment, workout management, workout completion, live program search, and role-based access control
-
-# System Test Plan – Online Women's Fitness Program System
-
 | Test ID | Feature | Test Procedure | Expected Result |
 |:---:|---|---|---|
 | TC01 | User Registration | Register a new member using valid information. | The account should be created successfully. |
